@@ -1331,3 +1331,46 @@ let y2 = 70;
     doc.save("Informe_BodyMetrics_Pro.pdf");
 
 }
+function nuevaEvaluacion(){
+
+     if(!confirm("¿Desea iniciar una nueva evaluación?")){
+
+        return;
+
+    }
+
+    // Limpiar formulario
+    document.getElementById("nombre").value = "";
+    document.getElementById("edad").value = "";
+    document.getElementById("sexo").selectedIndex = 0;
+
+    document.getElementById("peso").value = "";
+    document.getElementById("estatura").value = "";
+    document.getElementById("actividad").selectedIndex = 0;
+
+    document.getElementById("cuello").value = "";
+    document.getElementById("cintura").value = "";
+    document.getElementById("cadera").value = "";
+
+    document.getElementById("objetivo").selectedIndex = 0;
+    document.getElementById("sueno").value = "";
+
+    // Ocultar resultados
+    document.getElementById("resultado").style.display = "none";
+
+    // Limpiar recomendaciones
+    document.getElementById("listaRecomendaciones").innerHTML = "";
+
+    // Reiniciar barras
+    document.getElementById("barraIMC").style.width = "0%";
+    document.getElementById("barraGrasa").style.width = "0%";
+
+    // Subir al inicio
+    document.getElementById("evaluacion").scrollIntoView({
+    behavior: "smooth",
+    block: "start"
+});
+
+document.getElementById("nombre").focus();
+
+}
