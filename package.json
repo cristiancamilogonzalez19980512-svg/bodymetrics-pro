@@ -1,0 +1,15 @@
+{
+  "name": "bodymetrics-pro",
+  "version": "1.0.0",
+  "description": "Sistema Inteligente de Evaluación Corporal",
+  "type": "module",
+  "scripts": {
+    "build": "echo 'No build step required for static site'"
+  },
+  "keywords": ["bodymetrics", "health", "anthropometric"],
+  "author": "Cristian Camilo González Cortés",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  }
+}
