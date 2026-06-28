@@ -1,0 +1,1038 @@
+/*====================================================
+    BODYMETRICS PRO V2
+    Desarrollado por:
+    Cristian Camilo González Cortés
+
+    Asignatura:
+    Informática y Convergencia Tecnológica
+
+    Corporación Unificada Nacional
+=====================================================*/
+
+/*======================================
+        VARIABLES GLOBALES
+=======================================*/
+
+:root{
+
+    --colorPrincipal:#0d6efd;
+
+    --colorSecundario:#6c63ff;
+
+    --colorExito:#198754;
+
+    --colorAdvertencia:#ffc107;
+
+    --colorPeligro:#dc3545;
+
+    --colorInfo:#0dcaf0;
+
+    --colorOscuro:#1f2937;
+
+    --colorClaro:#f4f7fb;
+
+    --colorBlanco:#ffffff;
+
+    --grisClaro:#e9ecef;
+
+    --gris:#6c757d;
+
+    --sombra:
+
+        0px 12px 30px rgba(0,0,0,.12);
+
+    --radio:18px;
+
+    --transicion:.35s;
+
+}
+
+/*======================================
+        CONFIGURACIÓN GENERAL
+=======================================*/
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    background:var(--colorClaro);
+
+    font-family:'Poppins',sans-serif;
+
+    color:#333;
+
+}
+
+/*======================================
+        NAVBAR
+=======================================*/
+
+.navbar{
+
+    box-shadow:
+
+    0 5px 15px rgba(0,0,0,.15);
+
+    padding:15px 0;
+
+}
+
+.navbar-brand{
+
+    font-size:1.5rem;
+
+    font-weight:700;
+
+    letter-spacing:1px;
+
+}
+
+.nav-link{
+
+    color:white !important;
+
+    margin-left:15px;
+
+    transition:var(--transicion);
+
+    font-weight:500;
+
+}
+
+.nav-link:hover{
+
+    transform:translateY(-2px);
+
+    color:#ffe082 !important;
+
+}
+
+/*======================================
+        HERO
+=======================================*/
+.hero{
+
+    min-height:50vh;
+
+    display:flex;
+
+    align-items:center;
+
+    padding-top:0px;
+
+    background:
+    linear-gradient(
+        135deg,
+        var(--colorPrincipal),
+        var(--colorSecundario)
+    );
+
+    color:white;
+
+}
+
+.hero h1{
+
+    font-size:4rem;
+    font-weight:700;
+    margin-bottom:10px;
+
+}
+
+.hero h3{
+
+    margin-top:0;
+    margin-bottom:15px;
+    font-weight:500;
+
+}
+
+.hero p{
+
+    margin-top:0;
+    line-height:1.8;
+    font-size:18px;
+
+}
+
+.hero-img{
+
+    width:100%;
+
+    max-width:490px;
+
+    animation:
+
+    flotar
+
+    3s ease-in-out infinite;
+
+}
+
+/*======================================
+        ANIMACIÓN
+=======================================*/
+
+@keyframes flotar{
+
+    0%{
+
+        transform:translateY(0px);
+
+    }
+
+    50%{
+
+        transform:translateY(-15px);
+
+    }
+
+    100%{
+
+        transform:translateY(0px);
+
+    }
+
+}
+
+/*======================================
+        BOTONES
+=======================================*/
+
+.btn{
+
+    transition:var(--transicion);
+
+    border-radius:12px;
+
+}
+
+.btn:hover{
+
+    transform:
+
+    translateY(-4px);
+
+    box-shadow:
+
+    0px 10px 20px rgba(0,0,0,.20);
+
+}
+
+.btn-primary{
+
+    background:
+
+    var(--colorPrincipal);
+
+    border:none;
+
+}
+
+.btn-success{
+
+    border:none;
+
+}
+
+.btn-secondary{
+
+    border:none;
+
+}
+/*======================================
+        TARJETAS (CARDS)
+=======================================*/
+
+.card{
+
+    border:none;
+
+    border-radius:var(--radio);
+
+    box-shadow:var(--sombra);
+
+    overflow:hidden;
+
+    transition:var(--transicion);
+
+    background:var(--colorBlanco);
+
+}
+
+.card:hover{
+
+    transform:translateY(-6px);
+
+}
+
+.card-header{
+
+    background:linear-gradient(
+        135deg,
+        var(--colorPrincipal),
+        var(--colorSecundario)
+    );
+
+    color:white;
+
+    border:none;
+
+    padding:20px;
+
+}
+
+.card-header h2{
+
+    margin:0;
+
+    font-weight:600;
+
+}
+
+/*======================================
+        FORMULARIOS
+=======================================*/
+
+.form-label{
+
+    font-weight:600;
+
+    color:var(--colorOscuro);
+
+    margin-bottom:8px;
+
+}
+
+.form-control,
+.form-select{
+
+    border-radius:12px;
+
+    border:2px solid #dcdcdc;
+
+    padding:12px;
+
+    transition:var(--transicion);
+
+    font-size:16px;
+
+}
+
+.form-control:focus,
+.form-select:focus{
+
+    border-color:var(--colorPrincipal);
+
+    box-shadow:
+
+        0 0 10px rgba(13,110,253,.25);
+
+}
+
+.form-control:hover,
+.form-select:hover{
+
+    border-color:var(--colorSecundario);
+
+}
+
+/*======================================
+        TÍTULOS
+=======================================*/
+
+h2{
+
+    font-weight:700;
+
+    color:var(--colorOscuro);
+
+}
+
+h3{
+
+    font-weight:600;
+
+}
+
+h4{
+
+    font-weight:600;
+
+}
+
+h5{
+
+    color:var(--colorPrincipal);
+
+}
+
+/*======================================
+        BOTÓN CALCULAR
+=======================================*/
+
+#calcular{
+
+    width:320px;
+
+    height:65px;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    border-radius:15px;
+
+    transition:var(--transicion);
+
+}
+
+#calcular:hover{
+
+    transform:scale(1.05);
+
+}
+
+/*======================================
+        DASHBOARD
+=======================================*/
+
+.resultado-card{
+
+    border-radius:20px;
+
+    padding:25px;
+
+    text-align:center;
+
+    background:white;
+
+    box-shadow:var(--sombra);
+
+    transition:var(--transicion);
+
+    height:100%;
+
+}
+
+.resultado-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.resultado-card h2{
+
+    font-size:2.8rem;
+
+    margin-top:15px;
+
+    margin-bottom:15px;
+
+}
+
+.resultado-card h4{
+
+    margin-top:15px;
+
+    font-size:20px;
+
+}
+
+.resultado-card p{
+
+    font-size:18px;
+
+    margin:0;
+
+}
+
+/*======================================
+        ICONOS
+=======================================*/
+
+.resultado-card i{
+
+    font-size:55px;
+
+}
+
+.text-danger{
+
+    color:#dc3545 !important;
+
+}
+
+.text-success{
+
+    color:#198754 !important;
+
+}
+
+.text-warning{
+
+    color:#ffc107 !important;
+
+}
+
+.text-info{
+
+    color:#0dcaf0 !important;
+
+}
+
+.text-primary{
+
+    color:#0d6efd !important;
+
+}
+
+/*======================================
+        BADGES
+=======================================*/
+
+.badge{
+
+    padding:10px 18px;
+
+    font-size:15px;
+
+    border-radius:50px;
+
+    margin-top:15px;
+
+}
+
+/*======================================
+        PANEL RESULTADOS
+=======================================*/
+
+#resultado{
+
+    animation:
+
+        aparecer
+
+        .8s ease;
+
+}
+
+@keyframes aparecer{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0px);
+
+    }
+
+}
+
+/*======================================
+        PROGRESS
+=======================================*/
+
+.progress{
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    background:#d9d9d9;
+
+}
+
+.progress-bar{
+
+    font-weight:bold;
+
+    font-size:15px;
+
+    transition:2s;
+
+}
+/*======================================
+        RECOMENDACIONES
+=======================================*/
+
+#listaRecomendaciones{
+
+    list-style:none;
+
+    padding:0;
+
+}
+
+#listaRecomendaciones li{
+
+    background:white;
+
+    margin:12px 0;
+
+    padding:15px 20px;
+
+    border-left:6px solid var(--colorPrincipal);
+
+    border-radius:12px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+    transition:var(--transicion);
+
+}
+
+#listaRecomendaciones li:hover{
+
+    transform:translateX(8px);
+
+}
+
+/*======================================
+        COLORES SEGÚN RESULTADO
+=======================================*/
+
+.normal{
+
+    border-left:8px solid #198754;
+
+}
+
+.sobrepeso{
+
+    border-left:8px solid #ffc107;
+
+}
+
+.obesidad{
+
+    border-left:8px solid #dc3545;
+
+}
+
+.bajopeso{
+
+    border-left:8px solid #0dcaf0;
+
+}
+
+/*======================================
+        BOTONES DEL DASHBOARD
+=======================================*/
+
+#btnPDF{
+
+    min-width:220px;
+
+    height:55px;
+
+    border-radius:15px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+}
+
+#btnPDF:hover{
+
+    transform:scale(1.05);
+
+}
+
+/*======================================
+        FOOTER
+=======================================*/
+
+footer{
+
+    background:#1f2937;
+
+    color:white;
+
+}
+
+footer h4{
+
+    color:white;
+
+    font-weight:700;
+
+}
+
+footer hr{
+
+    width:250px;
+
+    margin:auto;
+
+    margin-top:20px;
+
+    margin-bottom:20px;
+
+}
+
+footer p{
+
+    margin-bottom:8px;
+
+}
+
+/*======================================
+        SCROLLBAR
+=======================================*/
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#f1f1f1;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--colorPrincipal);
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:var(--colorSecundario);
+
+}
+
+/*======================================
+        RESPONSIVE TABLET
+=======================================*/
+
+@media(max-width:992px){
+
+.hero{
+
+    min-height:auto;
+
+    text-align:center;
+
+    padding:80px 20px;
+
+}
+
+.hero h1{
+
+    font-size:3rem;
+
+}
+
+.hero h3{
+
+    font-size:1.5rem;
+
+}
+
+.hero-img{
+
+    margin-top:40px;
+
+    max-width:300px;
+
+}
+
+#calcular{
+
+    width:100%;
+
+}
+
+}
+
+/*======================================
+        RESPONSIVE CELULAR
+=======================================*/
+
+@media(max-width:768px){
+
+.hero h1{
+
+    font-size:2.4rem;
+
+}
+
+.hero h3{
+
+    font-size:1.2rem;
+
+}
+
+.hero p{
+
+    font-size:16px;
+
+}
+
+.navbar-brand{
+
+    font-size:1.2rem;
+
+}
+
+.resultado-card{
+
+    margin-bottom:20px;
+
+}
+
+.resultado-card h2{
+
+    font-size:2rem;
+
+}
+
+.card-body{
+
+    padding:20px;
+
+}
+
+}
+
+/*======================================
+        MODO OSCURO (PREPARADO)
+=======================================*/
+
+.dark-mode{
+
+    background:#111827;
+
+    color:white;
+
+}
+
+.dark-mode .card{
+
+    background:#1f2937;
+
+    color:white;
+
+}
+
+.dark-mode .form-control,
+
+.dark-mode .form-select{
+
+    background:#374151;
+
+    color:white;
+
+    border:1px solid #555;
+
+}
+
+.dark-mode footer{
+
+    background:#000;
+
+}
+
+/*======================================
+        IMPRESIÓN / PDF
+=======================================*/
+
+@media print{
+
+nav{
+
+    display:none;
+
+}
+
+.hero{
+
+    display:none;
+
+}
+
+button{
+
+    display:none;
+
+}
+
+body{
+
+    background:white;
+
+}
+
+.card{
+
+    box-shadow:none;
+
+}
+
+footer{
+
+    display:none;
+
+}
+
+}
+
+/*======================================
+        FIN BODYMETRICS PRO
+=======================================*/
+.hero-stats{
+
+    display:flex;
+
+    gap:25px;
+
+    margin-top:40px;
+
+    flex-wrap:wrap;
+
+}
+
+.stat-box{
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(12px);
+
+    padding:20px;
+
+    border-radius:18px;
+
+    width:140px;
+
+    text-align:center;
+
+    transition:.3s;
+
+}
+
+.stat-box:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.stat-box h2{
+
+    color:white;
+
+    font-size:32px;
+
+    margin-bottom:8px;
+
+}
+
+.stat-box p{
+
+    margin:0;
+
+    color:white;
+
+}
+.resultado-card{
+
+    border-top:6px solid var(--colorPrincipal);
+
+}
+.resultado-card:nth-child(1){
+
+    border-top-color:#0d6efd;
+
+}
+
+.resultado-card:nth-child(2){
+
+    border-top-color:#ffc107;
+
+}
+
+.resultado-card:nth-child(3){
+
+    border-top-color:#dc3545;
+
+}
+
+.resultado-card:nth-child(4){
+
+    border-top-color:#198754;
+
+}
+
+.resultado-card:nth-child(5){
+
+    border-top-color:#0dcaf0;
+
+}
+
+.resultado-card:nth-child(6){
+
+    border-top-color:#6f42c1;
+
+}
+#calcular{
+
+    animation:pulse 2s infinite;
+
+}
+
+@keyframes pulse{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.05);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+.logo-navbar{
+
+    width:120px;
+    height:120px;
+    object-fit:contain;
+
+}
